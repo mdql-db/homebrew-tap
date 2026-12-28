@@ -1,8 +1,8 @@
 class Mdql < Formula
   desc "A strict Markdown database with SQL-like queries"
   homepage "https://github.com/mdql-db/mdql"
-  url "https://github.com/mdql-db/mdql/archive/refs/tags/v0.6.1.tar.gz"
-  sha256 "e6b2caf7622cb709f35d3fb9f2b7f0ddf7e5a6e22401a40fa5df9ad77a049ca7"
+  url "https://github.com/mdql-db/mdql/archive/refs/tags/v0.6.2.tar.gz"
+  sha256 "1cc282a3caee276d55e99f3715d5f87f89476d2afdee0c83c8842a882c98a377"
   license "AGPL-3.0-only"
 
   depends_on "rust" => :build
